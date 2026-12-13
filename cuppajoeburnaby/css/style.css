@@ -170,7 +170,7 @@ a:hover, a:active, a:focus {
   border: none;
   margin-bottom: 0;
   background-color: #F4EFE5;
-  padding-top: 20px;
+  padding-top: 12px;
 }
 
 .custom-navbar .navbar-brand {
@@ -346,7 +346,8 @@ tr.end {
 
 #visit .visit-thumb {
   border-radius: 5px;
-  margin-bottom: 15px;
+  margin-top: 10px;
+  margin-bottom: 20px;
   padding: 0;
   overflow: hidden;
   position: relative;

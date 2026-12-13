@@ -459,6 +459,13 @@ tr.end {
     display: inline-block;
     margin-bottom: 5px;
   }
+  table {
+  width: 80%;
+}
+
+td {
+  width: 50%;
+}
 }
 
 @media (max-height: 520px) {
@@ -469,3 +476,5 @@ tr.end {
     height: auto;
   }
 }
+
+

@@ -395,12 +395,6 @@ tr.end {
   h4 {
     font-size: 18px;
   }
-  #home {
-    background-image: url("../images/main_banner_mobile.jpg");
-  }
-  .home-container {
-    width: 90%;
-  }
 }
 
 @media (max-width: 886px) {
@@ -458,12 +452,17 @@ tr.end {
     margin-bottom: 5px;
   }
   table {
-  width: 80%;
-}
-
-td {
-  width: 50%;
-}
+    width: 80%;
+  }
+  td {
+    width: 50%;
+  }
+  #home {
+    background-image: url("../images/main_banner_mobile.jpg");
+  }
+  .home-container {
+    width: 90%;
+  }
 }
 
 @media (max-height: 520px) {

@@ -21,7 +21,6 @@
               }
         });
 
-
         // Smoothscroll js
         $(function() {
           $('.custom-navbar a, #home a').bind('click', function(event) {
@@ -32,7 +31,6 @@
             event.preventDefault();
           });
         });  
-
 
         // WOW Animation js
         new WOW({ mobile: false }).init();

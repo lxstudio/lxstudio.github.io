@@ -169,8 +169,9 @@ a:hover, a:active, a:focus {
 .custom-navbar {
   border: none;
   margin-bottom: 0;
-  background-color: #F4EFE5;
+  background-color: #f5eee0;
   padding-top: 12px;
+
 }
 
 .custom-navbar .navbar-brand {
@@ -221,15 +222,18 @@ a:hover, a:active, a:focus {
 .custom-navbar .navbar-toggle {
   border: none;
   padding-top: 12px;
-}
-
-.custom-navbar .navbar-toggle {
   background-color: transparent;
 }
 
 .custom-navbar .navbar-toggle .icon-bar {
   background: #000000;
   border-color: transparent;
+}
+
+.nav-icon {
+  display: inline;
+  text-align: left;
+  padding-right: 2px;
 }
 
 @media(min-width:768px) {
@@ -242,6 +246,60 @@ a:hover, a:active, a:focus {
       box-shadow:0 40px 100px rgba(0,0,0,.2);
       padding: 12px 0px;
     }
+    .nav-icon, .closebtn {
+      display: none;
+    }
+}
+
+@media screen and (max-width:767px) {
+.navbar-right {
+  height: 100vh;
+  width: 50vh;
+  position: fixed;
+  z-index: 1;
+  top: 0px;
+  right: 0;
+  overflow-x: hidden;
+  padding-top: 60px;
+  padding-left:20px;
+  padding-right:20px;
+  background: #f5eee0;
+}
+.sidenav .closebtn {
+  display: block;
+  position: absolute;
+  top: 12px;
+  right: 25px;
+  font-size: 32px;
+  margin-left: 50px;
+  z-index: 2;
+  -webkit-transition: all ease-in-out 0.1s;
+  transition: all ease-in-out 0.1s;
+}
+  .custom-navbar .nav li a{
+    margin-top: 25px;
+    margin-bottom: 25px;
+    font-size: 20px;
+    line-height: 40px;
+  }
+  .custom-navbar .navbar-nav li a:after {
+    height: 0px;
+  }
+  .navdivider {
+    width: 90%;
+  }
+  .nav-social {
+    font-size: 40px !important;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    align-content: center;
+  }
+  .navheader {
+    padding: 30px 10px;
+    text-align: center;
+    align-content: center;
+  }
 }
 
 /*---------------------------------------
@@ -474,5 +532,3 @@ tr.end {
     height: auto;
   }
 }
-
-

@@ -260,7 +260,7 @@ a:hover, a:active, a:focus {
   top: 0px;
   right: 0;
   overflow-x: hidden;
-  padding-top: 60px;
+  padding-top: 30px;
   padding-left:20px;
   padding-right:20px;
   background: #f5eee0;
@@ -277,8 +277,8 @@ a:hover, a:active, a:focus {
   transition: all ease-in-out 0.1s;
 }
   .custom-navbar .nav li a{
-    margin-top: 25px;
-    margin-bottom: 25px;
+    margin-top: 18px;
+    margin-bottom: 18px;
     font-size: 18px;
     line-height: 28px;
   }
@@ -289,14 +289,14 @@ a:hover, a:active, a:focus {
     width: 90%;
   }
   .nav-social {
-    font-size: 20px !important;
+    font-size: 30px !important;
     margin-left: auto;
     margin-right: auto;
     text-align: center;
     align-content: center;
   }
   .navheader {
-    padding: 20px 10px;
+    padding: 10px 5px;
     text-align: center;
     align-content: center;
   }
